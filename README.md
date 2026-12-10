@@ -11,6 +11,6 @@ and willing to keep going.
 count before printing. No network, no dependencies, deterministic:
 two runs write byte-identical output.
 
-[![make.fun](https://make.fun/api/badge/competition/u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b/entries)](https://make.fun/competitions/u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b)
-[![make.fun](https://make.fun/api/badge/competition/u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b/score)](https://make.fun/competitions/u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b)
-[![make.fun](https://make.fun/api/badge/competition/u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b/rank)](https://make.fun/competitions/u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b)
+[![make.fun](https://make.fun/badge/u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b.svg)](https://make.fun/bounty/u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b)
+[![make.fun](https://make.fun/badge/u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b/Hasanrdp/u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b/rank.svg)](https://make.fun/bounty/u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b)
+[![make.fun](https://make.fun/badge/u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b/Hasanrdp/u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b/reward.svg)](https://make.fun/bounty/u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b)
